@@ -1,6 +1,7 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import type { WalletDetail, WalletScore } from "@/lib/types";
 import { ScoreBreakdown } from "./score-breakdown";
+import { ScoreChart } from "./score-chart";
 
 export function WalletExplanation({
   wallet,
@@ -41,6 +42,7 @@ export function WalletExplanation({
           </ul>
         </div>
         <ScoreBreakdown score={wallet} />
+        <ScoreChart score={wallet} />
         {detail && (
           <div className="grid gap-4 md:grid-cols-2 text-xs">
             <div className="neo-card">

@@ -41,6 +41,17 @@ export default function GraphPage() {
     );
   }
 
+  if (results.status !== "completed") {
+    return (
+      <main className="min-h-screen px-[6vw] py-12 space-y-4">
+        <p className="neo-badge bg-neo-yellow text-ink w-fit">Running</p>
+        <p className="text-neo-white/70">
+          Status: {results.status}. Graph will appear once analysis completes.
+        </p>
+      </main>
+    );
+  }
+
   return (
     <main className="min-h-screen px-[6vw] py-12 space-y-6">
       <div>

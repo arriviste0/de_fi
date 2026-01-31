@@ -68,6 +68,17 @@ export default function ResultsPage() {
     );
   }
 
+  if (results.status !== "completed") {
+    return (
+      <main className="min-h-screen px-[6vw] py-12 space-y-4">
+        <p className="neo-badge bg-neo-yellow text-ink w-fit">Running</p>
+        <p className="text-neo-white/70">
+          Status: {results.status}. This page will refresh automatically.
+        </p>
+      </main>
+    );
+  }
+
   return (
     <main className="min-h-screen px-[6vw] py-12 space-y-8">
       <header className="flex flex-wrap gap-4 items-center justify-between">
