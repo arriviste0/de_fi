@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-ink text-neo-white font-body;
+  background-image:
+    linear-gradient(120deg, rgba(38, 255, 122, 0.12), transparent 45%),
+    radial-gradient(circle at 20% 10%, rgba(255, 230, 0, 0.2), transparent 35%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.06) 0 2px,
+      transparent 2px 10px
+    );
+}
+
+.neo-panel {
+  @apply bg-panel border-2 border-black shadow-neo;
+}
+
+.neo-card {
+  @apply bg-steel border-2 border-black shadow-neo p-5;
+}
+
+.neo-badge {
+  @apply border-2 border-black px-2 py-1 uppercase text-xs tracking-wide;
+}
+
+.neo-input {
+  @apply bg-ink border-2 border-black px-3 py-2 text-sm text-neo-white;
+}
+
+.neo-section {
+  @apply space-y-4;
+}
+
+.reveal {
+  animation: reveal 0.8s ease forwards;
+}
